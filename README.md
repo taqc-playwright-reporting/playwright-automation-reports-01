@@ -93,7 +93,7 @@ npx playwright show-trace test-results/<describe-name>-<test-name>-chromium/trac
 
 **Вибір репортерів (3–4 речення):**
 
-> _Вписати тут..._
+> Ми обрали `list`, бо він одразу показує результат тестів у терміналі і з ним зручно працювати локально. Репортер `html` потрібен, щоб після запуску відкрити гарний звіт у браузері та подивитися деталі помилок. Репортер `junit` створює файл `test-results/results.xml`, який зручно використовувати в CI, наприклад у Jenkins або GitHub Actions. Також ми додали `trace: 'retain-on-failure'`, щоб зберігати trace тільки для тестів, які впали, і потім легше їх аналізувати.
 
 **Аналіз впалого тесту:**
 
@@ -353,7 +353,7 @@ Before asking an agent or a colleague, you must **independently** describe one f
 
 **Reporter choices (3–4 sentences):**
 
-> _Write here..._
+> We use the `list` reporter for local development because it gives fast, readable feedback directly in the terminal while the tests are running. The `html` reporter is useful after the run because it creates a visual report that is easy to inspect and share with teammates, especially when a test fails. The `junit` reporter writes results to `test-results/results.xml`, which is a standard format for CI dashboards such as Jenkins or GitHub Actions. We also enabled `trace: 'retain-on-failure'` so failed tests keep trace files for debugging without storing unnecessary traces for successful tests.
 
 **Failing test analysis:**
 
